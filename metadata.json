@@ -1,0 +1,6 @@
+{
+  "name": "The Next Press",
+  "description": "The Next Press (thenextpress.com) — WordPress themes and plugins, Shopify e-commerce stores, Google Sheets & Apps Script automations, and custom web engineering.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
